@@ -1,6 +1,4 @@
 HINTA = 5
-
-
 class Kassapaate:
     def __init__(self):
         self.myytyja_lounaita = 0
